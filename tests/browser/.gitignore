@@ -1,0 +1,5 @@
+# Dérivés régénérés par build-mock.mjs
+theme-*.css
+assets/
+out/
+node_modules/

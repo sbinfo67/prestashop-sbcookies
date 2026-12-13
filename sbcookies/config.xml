@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>sbcookies</name>
+    <displayName><![CDATA[SB Cookies — consentement RGPD]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Bandeau de consentement aux cookies conforme CNIL et Google Consent Mode v2, sans surcharge ni modification de thème. Reprend les réglages de Cookies Plus.]]></description>
+    <author><![CDATA[sbinfo67]]></author>
+    <tab><![CDATA[administration]]></tab>
+    <confirmUninstall><![CDATA[Désinstaller SB Cookies ? Le bandeau, les finalités et le journal des consentements seront supprimés.]]></confirmUninstall>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>

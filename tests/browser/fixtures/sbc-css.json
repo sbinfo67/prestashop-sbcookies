@@ -1,0 +1,89 @@
+{
+ "sbc": {
+  "text": "<p>Nous utilisons des cookies pour faire fonctionner la boutique, mesurer son audience et, avec votre accord, vous proposer des publicités adaptées. Vous pouvez accepter, refuser ou personnaliser vos choix.</p>",
+  "policy_url": "https://www.produitsdelaruche.fr/content/7-politique-de-cookies?x=1&y=2",
+  "layout": "modal",
+  "overlay": true,
+  "overlay_opacity": "0.5",
+  "colors": {
+   "bg": "#FFFFFF",
+   "text": "#1F2937",
+   "accept_bg": "#20BF6B",
+   "accept_text": "#FFFFFF",
+   "reject_bg": "#20BF6B",
+   "reject_text": "#FFFFFF",
+   "custom_bg": "#FFFFFF",
+   "custom_text": "#000000",
+   "custom_border": "#7A7A7A"
+  },
+  "custom_css": ".sbc-root .sbc-title{letter-spacing:2px} /* </style><script>alert(1)</script> */ .a > .b{color:red}",
+  "finalities": [
+   {
+    "id": 1,
+    "name": "Nécessaires",
+    "technical": true,
+    "description": "<p>Ces cookies sont indispensables au fonctionnement de la boutique (panier, connexion, sécurité).</p>",
+    "cookies": [
+     {
+      "name": "PrestaShop-<hash>",
+      "provider": "produitsdelaruche.fr",
+      "provider_url": "",
+      "purpose": "Conserve la session et le panier.",
+      "expiry": "20 jours"
+     },
+     {
+      "name": "sbcookies",
+      "provider": "produitsdelaruche.fr",
+      "provider_url": "",
+      "purpose": "Mémorise vos choix de consentement.",
+      "expiry": "6 mois"
+     }
+    ]
+   },
+   {
+    "id": 3,
+    "name": "Statistiques",
+    "technical": false,
+    "description": "<p>Ces cookies nous aident à comprendre comment la boutique est utilisée, de manière agrégée.</p>",
+    "cookies": [
+     {
+      "name": "_ga",
+      "provider": "Google",
+      "provider_url": "https://policies.google.com/technologies/cookies",
+      "purpose": "Distingue les visiteurs pour les statistiques d'audience.",
+      "expiry": "2 ans"
+     },
+     {
+      "name": "_ga_<id>",
+      "provider": "Google",
+      "provider_url": "https://policies.google.com/technologies/cookies",
+      "purpose": "Conserve l'état de la session de mesure.",
+      "expiry": "2 ans"
+     }
+    ]
+   },
+   {
+    "id": 4,
+    "name": "Marketing",
+    "technical": false,
+    "description": "<p>Ces cookies servent à mesurer l'efficacité de nos campagnes publicitaires et à vous proposer des annonces pertinentes.</p>",
+    "cookies": [
+     {
+      "name": "_gcl_au",
+      "provider": "Google",
+      "provider_url": "javascript:alert(1)",
+      "purpose": "Mesure des conversions publicitaires.",
+      "expiry": "3 mois"
+     },
+     {
+      "name": "oppref",
+      "provider": "OpenAI",
+      "provider_url": "",
+      "purpose": "Mesure des conversions OpenAI Ads.",
+      "expiry": "30 jours"
+     }
+    ]
+   }
+  ]
+ }
+}

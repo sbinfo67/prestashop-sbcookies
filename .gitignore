@@ -1,0 +1,6 @@
+dist/
+*~
+.phpunit.result.cache
+.phpunit.cache/
+node_modules/
+SPEC.md

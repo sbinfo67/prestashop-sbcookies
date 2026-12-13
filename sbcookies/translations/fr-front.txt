@@ -1,0 +1,18 @@
+# Traductions françaises des textes du front (banner.tpl, link.tpl). Format : anglais => français
+# Une ligne par chaîne ; les lignes vides et celles qui commencent par # sont ignorées.
+Cookie management => Gestion des cookies
+Close => Fermer
+Read our cookie policy => Lire notre politique de cookies
+(opens in a new tab) => (s'ouvre dans un nouvel onglet)
+Accept all => Tout accepter
+Reject all => Tout refuser
+Customize => Personnaliser
+Back => Retour
+Choose the categories of cookies you accept. You can change your choices at any time. => Choisissez les catégories de cookies que vous acceptez. Vous pouvez modifier vos choix à tout moment.
+Always active => Toujours actif
+Details => Détails
+Provider => Fournisseur
+Purpose => Finalité
+Duration => Durée
+Save my choices => Enregistrer mes choix
+Manage my cookies => Gérer mes cookies
